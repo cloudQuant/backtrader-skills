@@ -28,7 +28,7 @@ def test_ci_enforces_the_published_python_support_matrix() -> None:
     assert "python -m pytest" not in quality
 
     assert "fail-fast: false" in supported
-    assert 'python-version: ["3.10", "3.11", "3.12", "3.13"]' in supported
+    assert 'python-version: ["3.11", "3.12", "3.13"]' in supported
     assert "python-version: ${{ matrix.python-version }}" in supported
     assert 'python -m pip install -e ".[test]"' in supported
     assert supported.count("python -m pytest tests -q") == 1

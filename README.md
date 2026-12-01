@@ -45,7 +45,7 @@ checkout. A valid-looking package from another fork is rejected with
 
 ## Install the runtime
 
-From the `backtrader-skills` checkout, activate any supported Python 3.10–3.13 environment and
+From the `backtrader-skills` checkout, activate any supported Python 3.11–3.13 environment and
 install the distribution. Conda is optional; for example, `conda activate base` may be used before
 these commands:
 
@@ -404,7 +404,7 @@ Pages 后才会上线——见 docs/iterations/iteration-30-bilingual-docs-site/
 
 ## 安装运行时
 
-在 `backtrader-skills` 检出目录下，激活任意受支持的 Python 3.10–3.13 环境并安装本分
+在 `backtrader-skills` 检出目录下，激活任意受支持的 Python 3.11–3.13 环境并安装本分
 发。Conda 是可选的；例如，可在这些命令前先 `conda activate base`：
 
 ```bash

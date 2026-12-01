@@ -21,7 +21,7 @@ skills), `scripts/` (doctor, manifest/catalog builders, acceptance, eval scorer)
   `/Users/yunjinqi/opt/anaconda3/bin/conda run -n base python ...` (for example
   `/Users/yunjinqi/opt/anaconda3/bin/conda run -n base python -m pytest tests -q`)
 - Public README and product commands stay environment-agnostic (any supported Python
-  3.10–3.13). Never put the machine-specific conda path into product code, shipped files,
+  3.11–3.13). Never put the machine-specific conda path into product code, shipped files,
   or public docs.
 - Docs are written in English. The README is the exception: it is bilingual, and every
   English change needs the mirrored 中文 section updated too.
