@@ -52,7 +52,7 @@ def build_distribution_manifest(root: Path) -> dict[str, Any]:
         "schema_version": "backtrader-skills-distribution-v1",
         "product": "backtrader-skills",
         "version": __version__,
-        "python": ">=3.10,<3.14",
+        "python": ">=3.11",
         "backtrader": "https://github.com/cloudQuant/backtrader.git",
         "hosts": ["claude", "codex", "opencode", "openclaw"],
         "canonical_skills": [

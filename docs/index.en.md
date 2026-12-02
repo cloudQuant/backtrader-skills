@@ -34,7 +34,7 @@ rejected with `BACKTRADER_SOURCE_MISMATCH`.
 
 ## Get started
 
-From the `backtrader-skills` checkout, activate any supported Python 3.10–3.13 environment and
+From the `backtrader-skills` checkout, activate any supported Python 3.11–3.13 environment and
 install the distribution:
 
 ```bash

@@ -31,7 +31,7 @@
 
 ## 快速上手
 
-在 `backtrader-skills` 检出目录下，激活任意受支持的 Python 3.10–3.13 环境并安装本分
+在 `backtrader-skills` 检出目录下，激活任意受支持的 Python 3.11–3.13 环境并安装本分
 发：
 
 ```bash
